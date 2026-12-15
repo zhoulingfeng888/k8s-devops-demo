@@ -19,7 +19,7 @@ pipeline {
                     sh '''
                       set -eu
 
-                      kubectl apply -f k8s/dev/success-web.yaml
+                      kubectl apply -f k8s/dev/nginx-test.yaml
 
                       kubectl rollout status deployment/success-web \
                         --namespace dev \
